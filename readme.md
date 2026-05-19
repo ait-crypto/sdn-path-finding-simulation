@@ -1,10 +1,13 @@
 SDN key relay for QKDN simulation<!-- omit in toc -->
 ==
+[![GitHub release](https://img.shields.io/github/v/release/ait-crypto/sdn-path-finding-simulation)](https://github.com/ait-crypto/sdn-path-finding-simulation/releases)
 
 - [1. Overview](#1-overview)
 - [2. Usage](#2-usage)
   - [2.1. Install](#21-install)
   - [2.2. Usage](#22-usage)
+    - [2.2.1. Recreating the example results from the paper](#221-recreating-the-example-results-from-the-paper)
+    - [2.2.2. Generating a new graph](#222-generating-a-new-graph)
 - [3. Related publications](#3-related-publications)
 - [4. Acknowledgements](#4-acknowledgements)
 
@@ -67,7 +70,7 @@ python3 main.py
 
 The tool then guides you with commandline inputs through the simulation setup.
 
-For example re-creating the example results from the paper:
+### 2.2.1. Recreating the example results from the paper
 
 ```text
 --- Graph Selection ---
@@ -110,11 +113,41 @@ How many repetitions (N): 10
 Enter output directory where PNGs will be stored: ./tmp
 ```
 
+### 2.2.2. Generating a new graph
+
+If you want to generate a new graph and don't want to import one, you can generate a random one.
+
+```text
+--- Graph Selection ---
+1. Generate new random graph
+2. Load a saved graph
+3. Quit
+Select an option: 1 
+```
+
+Then enter the number of nodes the graph should have. It is a known issue that depending on the system parameter, too big graphs have trouble being displayed properly.
+
+```text
+Enter number of nodes: 10
+
+New graph generated successfully.
+
+--- Path Selection ---
+1. Choose source and destination
+2. Auto generate N
+3. Save graph
+4. Regenerate graph
+5. Quit
+Choose an option: 
+```
+
+Thereafter, proceed with the path and algorithm selection as described in the previous example.
+
 # 3. Related publications
 
 This repository complements research presented in the following publications:
 
-- TODO when published.
+- S. Laschet, G. Lendvay, T. Lorünser, P. James, L. Torresetti and A. Colombo, "Software Defined Networks Key Relay for Large-Scale Quantum Key Distribution Networks," 2026 International Conference on Quantum Communications, Networking, and Computing (QCNC), Kobe, Japan, 2026, pp. 715-719, doi: [10.1109/QCNC69040.2026.00115](https://doi.org/10.1109/QCNC69040.2026.00115).
 
 # 4. Acknowledgements
 
