@@ -115,7 +115,7 @@ Enter output directory where PNGs will be stored: ./tmp
 
 ### 2.2.2. Generating a new graph
 
-If you want to generate a new graph and don't want to import one, you can generate a random one.
+If you want to generate a new graph from scratch, you can generate a random one.
 
 ```text
 --- Graph Selection ---
